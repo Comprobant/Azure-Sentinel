@@ -16,7 +16,7 @@ requiredDataConnectors:
   - connectorId: GreyNoise2SentinelAPI
     dataTypes:
       - ThreatIntelIndicators
-queryFrequency: 4h
+queryFrequency: 1h
 queryPeriod: 14d
 triggerOperator: gt
 triggerThreshold: 0
@@ -65,5 +65,5 @@ entityMappings:
     fieldMappings:
       - identifier: Address
         columnName: CS_ipEntity
-version: 1.0.3
+version: 1.0.4
 kind: Scheduled
